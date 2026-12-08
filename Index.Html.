@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="de">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Die Welt der Löwen</title>
+
+</head>
+
+<body>
+
+    <h1>Willkommen in der Welt der Löwen!</h1>
+
+    <h2>Allgemeines über Löwen</h2>
+
+    <p>
+
+        Der Löwe ist eines der bekanntesten Raubtiere der Welt.
+
+        Er wird auch als König der Tiere bezeichnet. Löwen gehören
+
+        zur Familie der Katzen und leben hauptsächlich in Afrika.
+
+        Sie sind große und kräftige Tiere. Besonders bekannt sind
+
+        die männlichen Löwen durch ihre große Mähne.
+
+    </p>
+
+    <h2>Wo leben Löwen?</h2>
+
+    <p>
+
+        Die meisten wilden Löwen leben in Afrika. Dort findet man
+
+        sie vor allem in großen Graslandschaften und Savannen.
+
+        In diesen Gebieten gibt es viel Platz zum Leben und genug
+
+        Nahrung. Einige wenige Löwen leben auch in Indien.
+
+        Sie brauchen Wasser, Nahrung und einen sicheren Platz
+
+        zum Ausruhen.
+
+    </p>
+
+    <h2>Wie sehen Löwen aus?</h2>
+
+    <p>
+
+        Löwen haben ein gelblich-braunes Fell und einen langen
+
+        Schwanz. Männliche Löwen besitzen meistens eine große
+
+        Mähne. Diese kann unterschiedlich dunkel sein.
+
+        Weibliche Löwen haben keine große Mähne.
+
+        Ein ausgewachsener Löwe kann sehr schwer und kräftig werden.
+
+        Seine starken Beine helfen ihm beim Laufen und Springen.
+
+    </p>
+
+    <h2>Was fressen Löwen?</h2>
+
+    <p>
+
+        Löwen sind Fleischfresser. Sie ernähren sich zum Beispiel
+
+        von Zebras, Antilopen und Büffeln. Oft gehen mehrere
+
+        Löwinnen gemeinsam auf die Jagd. Sie arbeiten dabei
+
+        zusammen, um ihre Beute zu fangen. Löwen verbringen
+
+        außerdem viele Stunden am Tag mit Ausruhen und Schlafen.
+
+    </p>
+
+    <h2>Das Leben in einer Löwengruppe</h2>
+
+    <p>
+
+        Löwen leben häufig in Gruppen, die man Rudel nennt.
+
+        Ein Rudel besteht aus mehreren Weibchen, ihren Jungen
+
+        und manchmal einem oder mehreren Männchen.
+
+        Die Tiere bleiben oft lange zusammen.
+
+        Die erwachsenen Löwen beschützen die Gruppe und
+
+        kümmern sich um den Nachwuchs.
+
+    </p>
+
+    <h2>Die kleinen Löwenbabys</h2>
+
+    <p>
+
+        Löwenbabys werden auch Jungtiere genannt.
+
+        Bei ihrer Geburt sind sie noch sehr klein und können
+
+        noch nicht alleine leben. Ihre Mutter versorgt sie
+
+        mit Milch und beschützt sie vor Gefahren.
+
+        Wenn sie älter werden, lernen sie von den erwachsenen
+
+        Löwen, wie sie sich in der Natur zurechtfinden.
+
+    </p>
+
+    <h2>Sind Löwen gefährdet?</h2>
+
+    <p>
+
+        Ja, Löwen sind gefährdet. In vielen Gebieten gibt es
+
+        immer weniger wilde Löwen. Ein Grund dafür ist,
+
+        dass sie ihren Lebensraum verlieren. Auch Konflikte
+
+        mit Menschen können für Löwen gefährlich werden.
+
+        Deshalb gibt es Schutzgebiete und Organisationen,
+
+        die versuchen, die Tiere zu schützen.
+
+    </p>
+
+    <h2>Interessante Fakten</h2>
+
+    <ul>
+
+        <li>Löwen können ungefähr 20 Stunden am Tag ruhen.</li>
+
+        <li>Ein männlicher Löwe hat meistens eine Mähne.</li>
+
+        <li>Löwen können sehr laut brüllen.</li>
+
+        <li>Sie leben häufig in Gruppen.</li>
+
+        <li>Löwen gehören zur Familie der Katzen.</li>
+
+    </ul>
+
+    <h2>Ein Bild von einem Löwen</h2>
+
+    <img src="loewe.jpg" alt="Ein Löwe in der Savanne" width="500">
